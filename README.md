@@ -1,5 +1,7 @@
 # Shelly BLE RPC CLI
 
+[![circus](https://build.brkn.lol/badge/shelly-ble-rpc.svg)](https://build.brkn.lol/badge/shelly-ble-rpc)
+
 Small CLI for sending arbitrary Shelly Gen2+ RPC commands directly over BLE
 using [bleak](https://bleak.readthedocs.io/).
 
